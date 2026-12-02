@@ -1,0 +1,10 @@
+.demo .demo-form { display: grid; gap: .8rem; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); align-items: end; background: var(--card); border: 1px solid var(--borda); border-radius: 16px; padding: 1.2rem; margin-bottom: .6rem; }
+.demo label { display: grid; gap: .3rem; font-weight: 600; }
+.demo input, .demo select { font: inherit; padding: .6rem .7rem; border: 1px solid var(--borda); border-radius: 10px; background: var(--fundo); color: var(--texto); }
+.demo input:focus-visible, .demo select:focus-visible { outline: 3px solid var(--roxo); outline-offset: 2px; }
+.demo-msg { min-height: 1.5rem; font-weight: 600; }
+.demo-msg.erro { color: #b3261e; }
+.demo-msg.ok { color: #0d7a3a; }
+.abas { display: flex; flex-wrap: wrap; gap: .5rem; margin: 2rem 0 0; }
+.aba li, .contatos li { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .5rem; }
+.contatos li button { font: inherit; border: 1px solid var(--borda); background: transparent; color: var(--roxo); border-radius: 8px; padding: .25rem .6rem; cursor: pointer; }

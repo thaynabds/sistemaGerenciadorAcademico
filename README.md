@@ -1,3 +1,5 @@
+> 🔗 **Demonstração ao vivo:** https://thaynabdstec.com/sistema-academico-demo/
+
 # Sistema Acadêmico
 
 Projeto de conclusão do módulo de Java com Banco de Dados da Fuctura (turma J2 2026.2).

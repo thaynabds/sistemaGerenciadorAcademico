@@ -2,6 +2,8 @@
 
 # Sistema Acadêmico
 
+<!-- testes -->[![Testes](https://img.shields.io/badge/testes-9%20automatizados-2e7d32)](.github/workflows/testes.yml)<!-- /testes -->
+
 Projeto de conclusão do módulo de Java com Banco de Dados da Fuctura (turma J2 2026.2).
 
 ## Descrição

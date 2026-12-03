@@ -17,6 +17,6 @@ jobs:
           distribution: temurin
           java-version: "21"
           cache: maven
-      - run: ./mvnw -B verify
+      - run: mvn -B verify
       - name: Contador de testes do README em dia
         run: node --test scripts/contar-testes.test.mjs && node scripts/contar-testes.mjs --verificar
